@@ -1,20 +1,20 @@
 {
-  "name": "torch_optimizer",
-  "package": "torch-optimizer",
-  "version": "1.0.0",
-  "title": "مكتبة torch_optimizer — مكتبة torch_optimizer للغة APL للغة APL",
-  "description": "مكتبة torch_optimizer للغة APL. كلمات عربية للغة APL تلف حزمة torch_optimizer.",
-  "entry": "torch_optimizer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torch-optimizer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torch_optimizer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torch_optimizer"
+ "name": "torch_optimizer",
+ "package": "torch-optimizer",
+ "version": "1.0.0",
+ "title": "مكتبة torch_optimizer للغة APL",
+ "description": "مكتبة torch_optimizer للغة APL. كلمات عربية للغة APL تلف حزمة torch_optimizer.",
+ "entry": "torch_optimizer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torch-optimizer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torch_optimizer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torch_optimizer"
 }

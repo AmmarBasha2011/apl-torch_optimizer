@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة torch_optimizer للغة APL
 
 مكتبة torch_optimizer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_optimizer`.
